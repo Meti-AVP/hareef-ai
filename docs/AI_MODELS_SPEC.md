@@ -2,7 +2,7 @@
 
 > ملخص: الملف ده بيشرح كل "خانة" ذكاء اصطناعي في حرّيف: بتاخد إيه بالظبط، بتطلّع إيه بالظبط، وبتتركّب فين في الكود.
 > كل حاجة لازم تشتغل على الموبايل جوه WebView، وصورة اللاعب عمرها ما تخرج من الموبايل (المستخدمين أطفال وشباب تحت السن).
-> فيه الأرقام الحالية وطريقة قياسها، وجدول الموديلات المرشحة: GNM هو الطريق الأساسي للشكل، وFlexAvatar وNextFace تجارب على الكمبيوتر بس.
+> فيه الأرقام الحالية وطريقة قياسها، وجدول الموديلات المرشحة: GNM اتجرّب ومكسبش الطريقة الحالية في شكل الوش (متأجّل)، وFlexAvatar وNextFace تجارب على الكمبيوتر بس.
 
 Audience: an AI/ML engineer who will try face, head, hair and body models. This file describes the system as it
 stands in this snapshot (2026-12-20). Wherever this file and the code disagree, the code is right. Each section names
@@ -289,7 +289,9 @@ Shape-fit stats (`node studio/look/shape_test.mjs`, rerun for this handoff):
 
 **Known weakness.** The raw per-landmark shape vectors do not separate identity. The mean distance between a1 and a2
 (same man) is 2.50 mm, against 2.16 mm between a1 and b1. Pose and expression leak through one photo. A learned shape
-prior (GNM) is expected to fix this.
+prior was expected to fix this. GNM was tested on 2026-12-21: it is more consistent for the same man
+(1.36 mm within vs 2.32 mm between, ratio 1.71 against 1.13 for the shipped fit), but it does not beat the shipped fit on
+likeness (see §9). This remains an open problem.
 
 **Evaluation.**
 - `node studio/look/shape_test.mjs`: node only, seconds.
@@ -695,7 +697,7 @@ the photo must not leave the phone.
 
 | Candidate | What it gives | Slot | Runs where | Size / cost | Licence | Status |
 |---|---|---|---|---|---|---|
-| **Google GNM: GLR-Small + GNM Head v4** (main shape path) | GLR-Small: a TFLite landmark regressor, 448x448 ROI (expansion 0.2), **729 dense landmarks** with per-landmark variance. GNM Head: a parametric head with identity and expression bases ("PCA") and internal anatomy. Fit in JS by Levenberg-Marquardt on identity, pose and expression, then transferred to our landmarks as `D`, `w` (§3.3) | S2 (and S1 extra points) | On-device candidate. The TFLite needs a web runtime that loads its custom signature (to verify). The fit is plain JS | `model.tflite` 33,359,088 B (≈ 33 MB); full `gnm_head.npz` 53.8 MB (only the reduced bases must ship) | Apache-2.0 | Feasibility prototype in `studio/gnm` (**not in this snapshot**, active work): `glr_run.mjs`, `fit_core.js`, `transfer.mjs`, `shape_gnm.js`. Its numbers are preliminary and use a different metric, so they are not quoted here. Judge it on §3.4's NME and identity test |
+| **Google GNM: GLR-Small + GNM Head v4** (tested 2026-12-21, parked) | GLR-Small: a TFLite landmark regressor, 448x448 ROI (expansion 0.2), **729 dense landmarks** with per-landmark variance. GNM Head: a parametric head with identity and expression bases ("PCA") and internal anatomy. Fit in JS by Levenberg-Marquardt on identity, pose and expression, then transferred to our landmarks as `D`, `w` (§3.3) | S2 (and S1 extra points) | On-device candidate. The TFLite needs a web runtime that loads its custom signature (to verify). The fit is plain JS | `model.tflite` 33,359,088 B (≈ 33 MB); full `gnm_head.npz` 53.8 MB (only the reduced bases must ship) | Apache-2.0 | Feasibility prototype in `studio/gnm` (**not in this snapshot**, active work): `glr_run.mjs`, `fit_core.js`, `transfer.mjs`, `shape_gnm.js`. Result on a1/a2/b1/b2 (NME %, each head through its best camera): MediaPipe upper face 0.62 shipped vs 1.73 GNM (1.58 with 2 photos); GLR upper face 1.24 vs 1.63; face-ratio error 3.0 % vs 7.0 %. Runtime on the phone path: about 0.75 s for landmarks (3 passes, single-thread WASM; WebGPU in LiteRT.js 2.6.0 gave wrong landmarks) plus 0.2–0.9 s for the fit; ship size about 30–45 MB. Verdict: not shipped. Retest on new heads with neutral-expression photos and 60 identity terms |
 | **FlexAvatar** (CVPR 2026, TUM) | One image to a complete, animatable **3D Gaussian** head avatar (FLAME expression codes). No mesh | S2/S3 reference | **PC only**: CUDA PyTorch, Pixel3DMM tracking, nvdiffrast | FLEX-1 checkpoint (`ckpt-900k.pt`) | Code CC BY-NC 4.0 | Local PC test only, as a quality reference: novel views of the same photo to compare our heads with, or to supervise a shape or texture model offline. Environment under `tools/` (not in this repo) |
 | **NextFace** | Per photo: mesh (OBJ), diffuse / specular / roughness UV maps, spherical-harmonics light (9 bands) | S3 teacher (de-lit albedo, light) | **PC only** (CPU or CUDA, PyTorch, redner) | 4-5 min per image on a GPU; needs Basel Face Model 2017 (registration) + AlbedoMM | GPL-3.0 | Option: a teacher for slot 3's de-lighting and for evaluation (albedo error) |
 
