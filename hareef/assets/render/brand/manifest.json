@@ -1,0 +1,138 @@
+[
+  {
+    "file": "mark_anim.mp4",
+    "width": 720,
+    "height": 720,
+    "transparent": false,
+    "description": "Logo animation, 60 frames at 30 fps (2 s): darkness, the ring draws itself on as light, the sphere drops in and settles with a bounce, one soft pulse.",
+    "notes": "H.264 yuv420p crf 18 faststart, no audio. Camera fixed top-down; last frame equals the flat logo (mark_anim_last.webp)."
+  },
+  {
+    "file": "mark_anim_last.webp",
+    "width": 720,
+    "height": 720,
+    "transparent": false,
+    "description": "Last frame of mark_anim (the flat logo), to hold after the video ends.",
+    "notes": "Opaque black, 720x720."
+  },
+  {
+    "file": "mark_hero.webp",
+    "width": 1600,
+    "height": 1600,
+    "transparent": false,
+    "description": "Brand mark, three-quarter view: the sphere hovering above the ring of lime light on a dark reflective floor.",
+    "notes": "Opaque, black falls off to pure black at the edges so it can sit on a #000 screen."
+  },
+  {
+    "file": "mark_hero_alpha.webp",
+    "width": 1600,
+    "height": 1600,
+    "transparent": true,
+    "description": "Same three-quarter mark with transparent background (sphere opaque; ring, glow and floor reflection as light with alpha).",
+    "notes": "Made for dark backgrounds: the glow and reflection are additive light. On a light background use the sphere/ring layers instead."
+  },
+  {
+    "file": "art_stripes_lime.webp",
+    "width": 1600,
+    "height": 1000,
+    "transparent": false,
+    "description": "Card art: a pitch's mowing stripes as sculpted satin-black ribs, the centre circle and spot painted across them, grazed by lime light from the right.",
+    "notes": "Upper left stays near black for UI text; light falls off right to left."
+  },
+  {
+    "file": "art_stripes_white.webp",
+    "width": 1600,
+    "height": 1000,
+    "transparent": false,
+    "description": "Same ribbed pitch art under neutral white light, for tinting per club in the app.",
+    "notes": "Greyscale by construction: multiply or colourise in the app."
+  },
+  {
+    "file": "art_stripes_plus.webp",
+    "width": 1600,
+    "height": 1000,
+    "transparent": false,
+    "description": "Same ribbed pitch art under #D9E342 yellow light, for the paid tier.",
+    "notes": ""
+  },
+  {
+    "file": "art_net_lime.webp",
+    "width": 1600,
+    "height": 1000,
+    "transparent": false,
+    "description": "Card art: goal net in macro, twisted cord, shallow depth of field, a pool of lime light on black.",
+    "notes": "Left side falls into darkness and blur."
+  },
+  {
+    "file": "art_ball_lime.webp",
+    "width": 1600,
+    "height": 1000,
+    "transparent": false,
+    "description": "Card art (extra idea): the match ball in satin black, panels and seams grazed by lime light; two thirds of the frame is black.",
+    "notes": "Uses the approved procedural ball."
+  },
+  {
+    "file": "icon_1024.webp",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "description": "App icon. HAREEF mark seen from above: white ceramic sphere centred in a ring of lime light on a deep black glossy ground.",
+    "notes": "Opaque square, no rounded mask applied (the OS masks it). Legible at 60 px. No text."
+  },
+  {
+    "file": "icon_layer_ring.webp",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "description": "Icon layer: the lime light ring with its glow and the light it spills on the ground, on transparent.",
+    "notes": "Straight alpha derived from light-over-black, so it composites exactly over a dark plate; meant for dark backgrounds. Registered to icon_1024."
+  },
+  {
+    "file": "icon_layer_sphere.webp",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "description": "Icon layer: the white sphere alone, lit as in the icon (white key from upper left, lime wrap from the ring), on transparent.",
+    "notes": "Registered to icon_1024. No shadow."
+  },
+  {
+    "file": "icon_layer_bg.webp",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "description": "Icon layer: plain deep-black background plate with a very soft centre lift.",
+    "notes": "Opaque. Generated gradient, not a render."
+  },
+  {
+    "file": "icon_1024.png",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "description": "Lossless PNG copy of icon_1024.webp for the store icon / iOS Icon Composer.",
+    "notes": "Same pixels as the WebP master."
+  },
+  {
+    "file": "icon_layer_ring.png",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "description": "Lossless PNG copy of icon_layer_ring.webp for the store icon / iOS Icon Composer.",
+    "notes": "Same pixels as the WebP master."
+  },
+  {
+    "file": "icon_layer_sphere.png",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "description": "Lossless PNG copy of icon_layer_sphere.webp for the store icon / iOS Icon Composer.",
+    "notes": "Same pixels as the WebP master."
+  },
+  {
+    "file": "icon_layer_bg.png",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "description": "Lossless PNG copy of icon_layer_bg.webp for the store icon / iOS Icon Composer.",
+    "notes": "Same pixels as the WebP master."
+  }
+]

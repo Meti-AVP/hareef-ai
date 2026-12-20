@@ -1,0 +1,239 @@
+{
+ "generated": "2026-12-20T17:54:38.077Z",
+ "note": "Round B walkout (Blender 4.5 EEVEE): d:/fotmob/studio/blender/walkout_corridor.py (tunnel + four banners) and walkout_arena.py (stage). H.264 High, yuv420p, faststart, no audio. Each film has a WebP poster of its first frame.",
+ "films": {
+  "tunnel_night": {
+   "file": "tunnel_night.mp4",
+   "bytes": 2237171,
+   "w": 720,
+   "h": 1280,
+   "frames": 345,
+   "seconds": 11.5
+  },
+  "tunnel_pearl": {
+   "file": "tunnel_pearl.mp4",
+   "bytes": 2555159,
+   "w": 720,
+   "h": 1280,
+   "frames": 345,
+   "seconds": 11.5
+  },
+  "main_night": {
+   "file": "main_night.mp4",
+   "bytes": 1904399,
+   "w": 720,
+   "h": 1280,
+   "frames": 264,
+   "seconds": 8.8
+  },
+  "main_pearl": {
+   "file": "main_pearl.mp4",
+   "bytes": 1910143,
+   "w": 720,
+   "h": 1280,
+   "frames": 264,
+   "seconds": 8.8
+  },
+  "loop_night": {
+   "file": "loop_night.mp4",
+   "bytes": 828710,
+   "w": 720,
+   "h": 1280,
+   "frames": 120,
+   "seconds": 4
+  },
+  "loop_pearl": {
+   "file": "loop_pearl.mp4",
+   "bytes": 833870,
+   "w": 720,
+   "h": 1280,
+   "frames": 120,
+   "seconds": 4
+  },
+  "walkin_plain_night": {
+   "file": "walkin_plain_night.mp4",
+   "bytes": 1352596,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_plain_pearl": {
+   "file": "walkin_plain_pearl.mp4",
+   "bytes": 1368998,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_stripes_night": {
+   "file": "walkin_stripes_night.mp4",
+   "bytes": 1496008,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_stripes_pearl": {
+   "file": "walkin_stripes_pearl.mp4",
+   "bytes": 1424014,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_pinstripe_night": {
+   "file": "walkin_pinstripe_night.mp4",
+   "bytes": 1394444,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_pinstripe_pearl": {
+   "file": "walkin_pinstripe_pearl.mp4",
+   "bytes": 1411406,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_hoops_night": {
+   "file": "walkin_hoops_night.mp4",
+   "bytes": 1404365,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_hoops_pearl": {
+   "file": "walkin_hoops_pearl.mp4",
+   "bytes": 1420349,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_sash_night": {
+   "file": "walkin_sash_night.mp4",
+   "bytes": 1396505,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_sash_pearl": {
+   "file": "walkin_sash_pearl.mp4",
+   "bytes": 1418645,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_halves_night": {
+   "file": "walkin_halves_night.mp4",
+   "bytes": 1397084,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_halves_pearl": {
+   "file": "walkin_halves_pearl.mp4",
+   "bytes": 1410748,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_chevron_night": {
+   "file": "walkin_chevron_night.mp4",
+   "bytes": 1392538,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_chevron_pearl": {
+   "file": "walkin_chevron_pearl.mp4",
+   "bytes": 1409890,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_gradient_night": {
+   "file": "walkin_gradient_night.mp4",
+   "bytes": 1412951,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_gradient_pearl": {
+   "file": "walkin_gradient_pearl.mp4",
+   "bytes": 1426269,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_quarters_night": {
+   "file": "walkin_quarters_night.mp4",
+   "bytes": 1397002,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_quarters_pearl": {
+   "file": "walkin_quarters_pearl.mp4",
+   "bytes": 1413905,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_panels_night": {
+   "file": "walkin_panels_night.mp4",
+   "bytes": 1391926,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  },
+  "walkin_panels_pearl": {
+   "file": "walkin_panels_pearl.mp4",
+   "bytes": 1411833,
+   "w": 720,
+   "h": 1280,
+   "frames": 240,
+   "seconds": 8
+  }
+ },
+ "walkin_staging": {
+  "walkin_plain_night": {
+   "staging": "hero",
+   "height": 1.8065,
+   "encoded": "2026-12-20T17:50:09.938Z"
+  },
+  "walkin_plain_pearl": {
+   "staging": "hero",
+   "height": 1.8065,
+   "encoded": "2026-12-20T17:50:25.840Z"
+  }
+ },
+ "walkin_bytes": 28151476,
+ "timing": {
+  "tunnel": "shots: dolly 0-3 s; banners drop at 3.1 / 5.1 / 7.1 / 9.07 s (catch +0.4 s); 11.5 s; plays once",
+  "main": "tight on the empty slot 0-1.8 s, pull back to the wide 1.8-4.6 s while the stage lights, screens wake 3.55 s; 8.8 s; plays once",
+  "loop": "the wide hold, 4 s seamless loop; its first frame follows main's last",
+  "walkin": "one film per kit (walkin_<kit>_<look>.mp4, kits.json ids); 8 s; seconds 4-8 loop (keyframe at 4.0 s). hero staging (walkin_staging): from main's last frame the camera trucks to his mark as he walks in from the left wing, he celebrates toward us, then it pushes in (2.6-3.9 s) and he stands big in the left column, the app's card small at the top right; v3 staging: the camera rises and swings so the card moves right, he turns to the camera on his mark left of the card and celebrates"
+ },
+ "tracks": {
+  "corridor_track": "per banner (position, gov, age, club): one row per tunnel frame, [TLx,TLy,TRx,TRy,BRx,BRy,BLx,BLy, light, facing] in shares of the film, null when off the film or behind a nearer banner",
+  "arena_main_track": "per main frame until the camera settles (hold the last row): card rectangle and the two screen quads",
+  "arena_walkin_track": "the same for the hero walk-in (the camera move); the loop film uses main's last row",
+  "arena_walkin_v3_track": "the v3 walk-in's track, kept for films still in that staging"
+ }
+}

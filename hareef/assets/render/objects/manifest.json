@@ -1,0 +1,322 @@
+[
+  {
+    "file": "bell_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Notification bell: white enamel bell with steel band and knob, lime clapper. Object alone on transparent.",
+    "notes": "Floats, tilted as if ringing. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "bell.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Notification bell: white enamel bell with steel band and knob, lime clapper. Light studio backdrop, soft contact shadow.",
+    "notes": "Floats, tilted as if ringing."
+  },
+  {
+    "file": "cones_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "A small stack of four lime training cones. Object alone on transparent.",
+    "notes": "Lime is the object colour here. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "cones.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "A small stack of four lime training cones. Light studio backdrop, soft contact shadow.",
+    "notes": "Lime is the object colour here."
+  },
+  {
+    "file": "corner_flag_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Corner flag: lime cloth on a white pole with a sprung rubber base. Object alone on transparent.",
+    "notes": "Pole shortened from the real 1.5 m so the flag reads at icon size. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "corner_flag.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Corner flag: lime cloth on a white pole with a sprung rubber base. Light studio backdrop, soft contact shadow.",
+    "notes": "Pole shortened from the real 1.5 m so the flag reads at icon size."
+  },
+  {
+    "file": "envelope_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Sealed envelope (an application sent): white paper envelope with layered flaps and a lime seal carrying the mark. Object alone on transparent.",
+    "notes": "Floats, slightly rotated. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "envelope_tall.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Sealed envelope (an application sent): white paper envelope with layered flaps and a lime seal carrying the mark. Flow-hero framing: the object occupies only the lower 60 % of the frame (its top at about 42 %), centred, clean backdrop above.",
+    "notes": "Floats, slightly rotated. Same object, lighting and perspective as the square render; the space above is for a label and the status bar."
+  },
+  {
+    "file": "envelope.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Sealed envelope (an application sent): white paper envelope with layered flaps and a lime seal carrying the mark. Light studio backdrop, soft contact shadow.",
+    "notes": "Floats, slightly rotated."
+  },
+  {
+    "file": "medal_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Medal in #D9E342 metal with the HAREEF mark in relief (dome inside a ring), graphite ribbon with white stripes folded into a V. Object alone on transparent.",
+    "notes": "Floats above the floor (hanging pose). No text. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "medal_tall.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Medal in #D9E342 metal with the HAREEF mark in relief (dome inside a ring), graphite ribbon with white stripes folded into a V. Flow-hero framing: the object occupies only the lower 60 % of the frame (its top at about 42 %), centred, clean backdrop above.",
+    "notes": "Floats above the floor (hanging pose). No text. Same object, lighting and perspective as the square render; the space above is for a label and the status bar."
+  },
+  {
+    "file": "medal.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Medal in #D9E342 metal with the HAREEF mark in relief (dome inside a ring), graphite ribbon with white stripes folded into a V. Light studio backdrop, soft contact shadow.",
+    "notes": "Floats above the floor (hanging pose). No text."
+  },
+  {
+    "file": "mini_goal_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Mini training goal: white tube frame with a real net (modelled cords), lime joint sleeves. Object alone on transparent.",
+    "notes": "Net is graphite so it reads on light and dark. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "mini_goal.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Mini training goal: white tube frame with a real net (modelled cords), lime joint sleeves. Light studio backdrop, soft contact shadow.",
+    "notes": "Net is graphite so it reads on light and dark."
+  },
+  {
+    "file": "padlock_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Padlock, closed: satin white body, polished steel shackle, lime escutcheon with keyhole. Object alone on transparent.",
+    "notes": "Pairs with padlock_open. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "padlock_open_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "The same padlock unlocked: shackle lifted and swung round its long leg, free leg in the air, empty hole in view. Object alone on transparent.",
+    "notes": "Registered pixel for pixel to the closed padlock in each framing (square, _tall, _alpha): cross-fade the pair for the unlock moment; only the shackle changes. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "padlock_open_tall.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "The same padlock unlocked: shackle lifted and swung round its long leg, free leg in the air, empty hole in view. Flow-hero framing: the object occupies only the lower 60 % of the frame (its top at about 42 %), centred, clean backdrop above.",
+    "notes": "Registered pixel for pixel to the closed padlock in each framing (square, _tall, _alpha): cross-fade the pair for the unlock moment; only the shackle changes. Same object, lighting and perspective as the square render; the space above is for a label and the status bar."
+  },
+  {
+    "file": "padlock_open.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "The same padlock unlocked: shackle lifted and swung round its long leg, free leg in the air, empty hole in view. Light studio backdrop, soft contact shadow.",
+    "notes": "Registered pixel for pixel to the closed padlock in each framing (square, _tall, _alpha): cross-fade the pair for the unlock moment; only the shackle changes."
+  },
+  {
+    "file": "padlock_tall.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Padlock, closed: satin white body, polished steel shackle, lime escutcheon with keyhole. Flow-hero framing: the object occupies only the lower 60 % of the frame (its top at about 42 %), centred, clean backdrop above.",
+    "notes": "Pairs with padlock_open. Same object, lighting and perspective as the square render; the space above is for a label and the status bar."
+  },
+  {
+    "file": "padlock.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Padlock, closed: satin white body, polished steel shackle, lime escutcheon with keyhole. Light studio backdrop, soft contact shadow.",
+    "notes": "Pairs with padlock_open."
+  },
+  {
+    "file": "phone_tripod_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Phone on a mini tripod, filming (the \"upload your match\" object): white phone seen from its camera side, graphite tripod, lime ring on the ball head, lime record LED. Object alone on transparent.",
+    "notes": "Rear camera faces the viewer (the phone is filming you); see phone_tripod_front for the dark-screen side. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "phone_tripod_front_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Phone on a mini tripod from the screen side: screen dark, a small lime record mark (ring and dot) in its corner. Object alone on transparent.",
+    "notes": "Alternate view of phone_tripod. No UI, no text. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "phone_tripod_front.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Phone on a mini tripod from the screen side: screen dark, a small lime record mark (ring and dot) in its corner. Light studio backdrop, soft contact shadow.",
+    "notes": "Alternate view of phone_tripod. No UI, no text."
+  },
+  {
+    "file": "phone_tripod_tall.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Phone on a mini tripod, filming (the \"upload your match\" object): white phone seen from its camera side, graphite tripod, lime ring on the ball head, lime record LED. Flow-hero framing: the object occupies only the lower 60 % of the frame (its top at about 42 %), centred, clean backdrop above.",
+    "notes": "Rear camera faces the viewer (the phone is filming you); see phone_tripod_front for the dark-screen side. Same object, lighting and perspective as the square render; the space above is for a label and the status bar."
+  },
+  {
+    "file": "phone_tripod.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Phone on a mini tripod, filming (the \"upload your match\" object): white phone seen from its camera side, graphite tripod, lime ring on the ball head, lime record LED. Light studio backdrop, soft contact shadow.",
+    "notes": "Rear camera faces the viewer (the phone is filming you); see phone_tripod_front for the dark-screen side."
+  },
+  {
+    "file": "player_card_blank_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Blank player card: a tall satin-black collectible card standing at a slight angle, thin lime edge light all round, slight thickness, a quiet inset panel. No text, no artwork. Object alone on transparent.",
+    "notes": "Meant to carry the player's data in the app; the face is turned about 17 degrees. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "player_card_blank.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Blank player card: a tall satin-black collectible card standing at a slight angle, thin lime edge light all round, slight thickness, a quiet inset panel. No text, no artwork. Light studio backdrop, soft contact shadow.",
+    "notes": "Meant to carry the player's data in the app; the face is turned about 17 degrees."
+  },
+  {
+    "file": "shield_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Shield with a lime tick (guardian consent given): white shield, raised gloss panel, steel inlay line. Object alone on transparent.",
+    "notes": "Floats. Pairs with shield_plain. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "shield_plain_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "The same shield with no tick (consent not yet given). Object alone on transparent.",
+    "notes": "Registered pixel for pixel to shield (same model, camera and framing): cross-fade shield_plain -> shield and only the tick arrives. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "shield_plain.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "The same shield with no tick (consent not yet given). Light studio backdrop, soft contact shadow.",
+    "notes": "Registered pixel for pixel to shield (same model, camera and framing): cross-fade shield_plain -> shield and only the tick arrives."
+  },
+  {
+    "file": "shield.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Shield with a lime tick (guardian consent given): white shield, raised gloss panel, steel inlay line. Light studio backdrop, soft contact shadow.",
+    "notes": "Floats. Pairs with shield_plain."
+  },
+  {
+    "file": "stopwatch_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Stopwatch: steel case, crown and pushers, tick-only dial (no numerals), lime hand, glass. Object alone on transparent.",
+    "notes": "Floats above the floor. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "stopwatch.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Stopwatch: steel case, crown and pushers, tick-only dial (no numerals), lime hand, glass. Light studio backdrop, soft contact shadow.",
+    "notes": "Floats above the floor."
+  },
+  {
+    "file": "tactics_board_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Coach's clipboard with a magnetic pitch board: white board, graphite pitch with white lines, white and lime magnets, steel clip. Object alone on transparent.",
+    "notes": "No text. Floats, leaning back. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "tactics_board.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Coach's clipboard with a magnetic pitch board: white board, graphite pitch with white lines, white and lime magnets, steel clip. Light studio backdrop, soft contact shadow.",
+    "notes": "No text. Floats, leaning back."
+  },
+  {
+    "file": "trophy_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Trophy cup for the paid tier and levels: polished #D9E342 metal cup with two handles on a graphite plinth. Object alone on transparent.",
+    "notes": "Paid-tier yellow, no lime. Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "trophy_tall.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Trophy cup for the paid tier and levels: polished #D9E342 metal cup with two handles on a graphite plinth. Flow-hero framing: the object occupies only the lower 60 % of the frame (its top at about 42 %), centred, clean backdrop above.",
+    "notes": "Paid-tier yellow, no lime. Same object, lighting and perspective as the square render; the space above is for a label and the status bar."
+  },
+  {
+    "file": "trophy.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Trophy cup for the paid tier and levels: polished #D9E342 metal cup with two handles on a graphite plinth. Light studio backdrop, soft contact shadow.",
+    "notes": "Paid-tier yellow, no lime."
+  },
+  {
+    "file": "whistle_alpha.webp",
+    "width": 1000,
+    "height": 1000,
+    "transparent": true,
+    "description": "Referee whistle lying on its side: white body, graphite bite sleeve, steel split ring, lime pea visible through the window, lime cord. Object alone on transparent.",
+    "notes": "Object sits inside the frame with margin; its soft black contact shadow fades to zero before the frame edge (alpha 0 on every border pixel), so it can go on light, dark or coloured backgrounds."
+  },
+  {
+    "file": "whistle.webp",
+    "width": 1200,
+    "height": 1200,
+    "transparent": false,
+    "description": "Referee whistle lying on its side: white body, graphite bite sleeve, steel split ring, lime pea visible through the window, lime cord. Light studio backdrop, soft contact shadow.",
+    "notes": ""
+  }
+]

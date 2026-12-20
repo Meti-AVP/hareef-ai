@@ -1,0 +1,15 @@
+{
+  "name": "hareef-studio",
+  "private": true,
+  "type": "module",
+  "description": "Offline render studio: path-traced 3D assets, brand boards, app screenshots",
+  "dependencies": {
+    "@gradio/client": "^2.9.0",
+    "onnxruntime-node": "^1.31.1",
+    "puppeteer-core": "^26.0.0",
+    "sharp": "^0.35.6",
+    "three": "^0.170.0",
+    "three-gpu-pathtracer": "^0.0.23",
+    "three-mesh-bvh": "^0.7.8"
+  }
+}

@@ -1,0 +1,21 @@
+# installs and caches
+node_modules/
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
+.metro-health-check*
+
+# secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.mobileprovision
+
+# OS
+.DS_Store
+Thumbs.db

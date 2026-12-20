@@ -1,0 +1,122 @@
+[
+  {
+    "file": "pitch_low_portrait.webp",
+    "width": 1080,
+    "height": 2340,
+    "transparent": false,
+    "description": "Night stadium, camera at grass level 1.5 m behind the ball on the penalty spot, goal and LED floodlight banks above it. Shallow depth of field: ball and nearby blades sharp.",
+    "notes": "Full phone screen behind UI. Top ~25% and the bottom edge fall to black (vignette baked in) so white text reads and the image melts into a black screen. Ball centre at about x 0.34, y 0.82."
+  },
+  {
+    "file": "pitch_low_landscape.webp",
+    "width": 1600,
+    "height": 1000,
+    "transparent": false,
+    "description": "Same low pitch view in landscape: ball on the penalty spot, goal, stand and five floodlight banks.",
+    "notes": "Vignette baked in. Ball right of centre in the lower third."
+  },
+  {
+    "file": "pitch_low_number.webp",
+    "width": 1080,
+    "height": 2340,
+    "transparent": false,
+    "description": "Variant of pitch_low for a big number overlay: ball and goal low in the frame, floodlights in the upper third.",
+    "notes": "The band from about y 0.42 to 0.66 is quiet and dark (roof and upper stand, fascia light line hidden) and is meant to carry a large number. Ball centre at about x 0.50, y 0.88."
+  },
+  {
+    "file": "stadium_wide_landscape.webp",
+    "width": 1600,
+    "height": 1000,
+    "transparent": false,
+    "description": "Establishing view from the upper tier in a corner of the stands across the floodlit pitch.",
+    "notes": "High-contrast grade, dark stands, pitch is the bright subject. Vignette baked in."
+  },
+  {
+    "file": "stadium_wide_portrait.webp",
+    "width": 1080,
+    "height": 2340,
+    "transparent": false,
+    "description": "Portrait version of the establishing view: black sky in the upper 40%, roof-edge floodlights, pitch and near seats below.",
+    "notes": "Upper part is near black for titles; bottom edge fades to black."
+  },
+  {
+    "file": "stadium_card.webp",
+    "width": 1600,
+    "height": 1000,
+    "transparent": false,
+    "description": "Card crop of the wide view: pitch in the lower right, quiet dark space in the upper left for a title.",
+    "notes": "Upper-left is near black (roof edge lights on the near side are hidden from the camera in this shot)."
+  },
+  {
+    "file": "centre_top.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Straight down on the centre circle, ball exactly on the centre spot, circle centred in the square frame.",
+    "notes": "Circle centre = image centre; circle diameter = 0.636 of the frame width. Real scale, so the ball is small (about 15 px). Corners vignette to dark. Pitch long axis is vertical."
+  },
+  {
+    "file": "goal_net.webp",
+    "width": 1080,
+    "height": 2340,
+    "transparent": false,
+    "description": "From behind the goal through the net: net twine sharp in front, pitch, ball on the penalty spot and far floodlights soft behind.",
+    "notes": "Focus is on the net. Top 20% and bottom edge fall to black."
+  },
+  {
+    "file": "pitch_board.webp",
+    "width": 1200,
+    "height": 1600,
+    "transparent": false,
+    "description": "Whole pitch from a high three-quarter angle (56 degrees), own goal at the bottom, opponent goal at the top, evenly lit, dark stands around.",
+    "notes": "Board for the position picker. Use pitch_board.json for the projected coordinates (corners, centre, 11 positions, and a homography for any other pitch point)."
+  },
+  {
+    "file": "pitch_board.json",
+    "width": 0,
+    "height": 0,
+    "transparent": false,
+    "description": "Projected normalised image coordinates for pitch_board.webp (corners, centre, positions, homography).",
+    "notes": "x from the left 0..1, y from the top 0..1."
+  },
+  {
+    "file": "intro_poster.webp",
+    "width": 720,
+    "height": 1560,
+    "transparent": false,
+    "description": "Poster for intro.mp4: the first moment with every floodlight bank on (t = 2.0 s), camera still low over the grass in front of the ball on the centre spot.",
+    "notes": "Same size as the video (720x1560). Rendered as a clean still of video frame 61 without motion blur, so it is sharper than that video frame."
+  },
+  {
+    "file": "intro_last.webp",
+    "width": 720,
+    "height": 1560,
+    "transparent": false,
+    "description": "Last frame of intro.mp4: the ball on the centre spot seen from directly above, centred in the centre circle.",
+    "notes": "Identical to the held final frames of the video (frames 134-150). Ball / circle centre = exact image centre (x 0.5, y 0.5); circle diameter = 0.85 of the frame width. The app dissolves from this into the logo."
+  },
+  {
+    "file": "intro.mp4",
+    "width": 720,
+    "height": 1560,
+    "transparent": false,
+    "description": "Opening shot of the app: near darkness, the floodlight banks come on one after another while the camera glides low over the grass to the ball on the centre spot, then rises and tilts until it looks straight down on the centre circle, and holds.",
+    "notes": "H.264 yuv420p, crf 20, faststart, no audio, 5.0 s at 30 fps. 0-2.0 s: near darkness, floodlight banks switch on pair by pair from the far end while the camera glides low towards the ball on the centre spot; 2.0-4.4 s: rises and tilts to straight down; 4.4-5.0 s: holds (identical frames). Last frame = intro_last.webp: ball on the centre spot at the exact image centre, centre circle diameter = 0.85 of the frame width. Poster = the first frame with every bank on (t = 2.0 s), rendered as a clean still without motion blur. File size 2601 KB."
+  },
+  {
+    "file": "finish_pitch.webp",
+    "width": 1080,
+    "height": 2340,
+    "transparent": false,
+    "description": "Sign-up finish screen: the athlete (white kit) standing on the centre spot with his right boot on the ball, seen from the front from below chest height, far goal and floodlight banks out of focus behind him. One render: lit by the stadium floodlights, real shadows on the real grass, his ball is the only ball.",
+    "notes": "Built for the UI: top 30% is near black (mean level 4/255) for the name and chips; the athlete spans y 0.325 (top of head) to 0.815 (feet), x 0.29-0.70, head centred at x 0.50; the bottom 15% is empty grass falling to black (last 5% is black) for the button. The two banks sit at y 0.37, x 0.10 and 0.90. Nothing bright is behind his head."
+  },
+  {
+    "file": "finish_pitch_card.webp",
+    "width": 1600,
+    "height": 1000,
+    "transparent": false,
+    "description": "Landscape card of the same set-up: the athlete on the right third with his boot on the ball, quiet dark space on the left for text.",
+    "notes": "Athlete spans y 0.13-0.90, x 0.61-0.79, head at x 0.70. The left 45% is dark (mean level 12/255) with the pitch lines fading into it; two floodlight banks top right, far goal behind his left hand."
+  }
+]

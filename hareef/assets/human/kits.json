@@ -1,0 +1,196 @@
+{
+ "about": "HAREEF kit templates: 10 original designs (no maker, sponsor, league or club marks). Colours are sRGB hex and fully recolourable: the 3D player (studio/human/hareef_player.blend, assets/human/player.glb) takes primary/secondary/trim/shorts/socks per template; template index = kit_template on the rig.",
+ "collars": [
+  "crew",
+  "vee",
+  "grandad"
+ ],
+ "runtime": {
+  "glb": "assets/human/player.glb (v2, 7.2 MB, glTF 2.0 binary; metres, Y up, the player faces +Z, boot soles at about y = -0.01; rest pose = the MPFB standing A-pose): one skin of 53 game-engine bones; body (18.5k triangles, skin baked to a 2048 JPEG, the parts under the kit are cut away), eyes, brows painted into the skin texture (no brow mesh), four soft lash cards (material GLB_eyelashes, 96 triangles), teeth, crew-neck shirt + shorts + socks (one shared 1024 kit texture, default = template 0 colours), onyx boots with Night green #21A341 studs and accents (baked 512 JPEG), hair for all six styles. Animations (sampled at 30 fps): idle 8.0 s, celebrate_1 6.4 s (arms-out airplane, travels), celebrate_2 6.8 s. 77k triangles in the file, about 36-47k drawn at once (one hairstyle). Built by studio/blender/human_glb.py from studio/human/hareef_player_v4.blend (the v4 library: v4 real-time hair, green boots); the v3 file is kept as studio/human/work/player_v3_backup.glb. Body and head mesh, head UVs, bone names and clips are the same as v3.",
+  "kit_swap": "Each kit template has a mask in assets/human/kits/mask_<id>.png (512 px, same UVs as the kit meshes): R = base colour weight (shirt primary; on the shorts and socks their own colour), G = secondary colour weight, B = trim weight, A = covered. Runtime colour = R*base + G*secondary + B*trim, multiplied by the default kit texture's luminance for fabric shading if wanted. In three.js: swap material.map for a small shader (onBeforeCompile) that reads the mask and the colours as uniforms; shirt, shorts and socks are separate meshes (kit_shirt_crew, kit_shorts, kit_socks) so each gets its own base colour.",
+  "hair_swap": "Nodes cards_<style> (fade_crop, curly_top, buzz, medium_curls, wavy_medium, slick_back): show one, hide the rest. Each node has two primitives: HAREEF_HairCap (the scalp cap, the main hair on buzz and fade_crop and a dark under-layer on the rest: tileable stubble, coil or straight texture per style, its edge and the fade fade through COLOR_0 alpha, so keep vertex colours on) and HAREEF_HairCards (the cards, with custom normals that follow the scalp so they shade as one volume; buzz has only 60 short cards). Both are alpha BLEND: draw the cap first (lower renderOrder) and the cards after it with depthWrite off. Hair colour = baseColorFactor x texture: black = the default factor, dark brown = a factor of about #3B2A20.",
+  "numbers": "The back number is baked into the default texture only (10). For other numbers draw the digit into the kit texture at runtime or use the Blender library for renders."
+ },
+ "kits": [
+  {
+   "index": 0,
+   "id": "plain",
+   "name": {
+    "ar": "سادة",
+    "en": "Plain"
+   },
+   "colors": {
+    "primary": "#B5121B",
+    "secondary": "#FFFFFF",
+    "trim": "#FFFFFF",
+    "shorts": "#FFFFFF",
+    "socks": "#B5121B"
+   },
+   "collar": "crew",
+   "thumbnail": "kits/plain.webp",
+   "thumbnail_exists": true
+  },
+  {
+   "index": 1,
+   "id": "stripes",
+   "name": {
+    "ar": "خطوط طولية",
+    "en": "Stripes"
+   },
+   "colors": {
+    "primary": "#F4F4F2",
+    "secondary": "#B5121B",
+    "trim": "#B5121B",
+    "shorts": "#F4F4F2",
+    "socks": "#F4F4F2"
+   },
+   "collar": "crew",
+   "thumbnail": "kits/stripes.webp",
+   "thumbnail_exists": true
+  },
+  {
+   "index": 2,
+   "id": "pinstripe",
+   "name": {
+    "ar": "خطوط رفيعة",
+    "en": "Pinstripe"
+   },
+   "colors": {
+    "primary": "#101820",
+    "secondary": "#2E7D4F",
+    "trim": "#2E7D4F",
+    "shorts": "#101820",
+    "socks": "#101820"
+   },
+   "collar": "grandad",
+   "thumbnail": "kits/pinstripe.webp",
+   "thumbnail_exists": true
+  },
+  {
+   "index": 3,
+   "id": "hoops",
+   "name": {
+    "ar": "أطواق",
+    "en": "Hoops"
+   },
+   "colors": {
+    "primary": "#0B3D2E",
+    "secondary": "#F2F2EE",
+    "trim": "#F2F2EE",
+    "shorts": "#0B3D2E",
+    "socks": "#0B3D2E"
+   },
+   "collar": "crew",
+   "thumbnail": "kits/hoops.webp",
+   "thumbnail_exists": true
+  },
+  {
+   "index": 4,
+   "id": "sash",
+   "name": {
+    "ar": "وشاح",
+    "en": "Sash"
+   },
+   "colors": {
+    "primary": "#F7F7F5",
+    "secondary": "#C8102E",
+    "trim": "#C8102E",
+    "shorts": "#F7F7F5",
+    "socks": "#F7F7F5"
+   },
+   "collar": "vee",
+   "thumbnail": "kits/sash.webp",
+   "thumbnail_exists": true
+  },
+  {
+   "index": 5,
+   "id": "halves",
+   "name": {
+    "ar": "نصين",
+    "en": "Halves"
+   },
+   "colors": {
+    "primary": "#14284B",
+    "secondary": "#E8C547",
+    "trim": "#E8C547",
+    "shorts": "#14284B",
+    "socks": "#14284B"
+   },
+   "collar": "crew",
+   "thumbnail": "kits/halves.webp",
+   "thumbnail_exists": true
+  },
+  {
+   "index": 6,
+   "id": "chevron",
+   "name": {
+    "ar": "شيفرون",
+    "en": "Chevron"
+   },
+   "colors": {
+    "primary": "#1D1D1F",
+    "secondary": "#21A341",
+    "trim": "#21A341",
+    "shorts": "#1D1D1F",
+    "socks": "#1D1D1F"
+   },
+   "collar": "vee",
+   "thumbnail": "kits/chevron.webp",
+   "thumbnail_exists": true
+  },
+  {
+   "index": 7,
+   "id": "gradient",
+   "name": {
+    "ar": "تدرج",
+    "en": "Gradient"
+   },
+   "colors": {
+    "primary": "#0F4C81",
+    "secondary": "#62B6E8",
+    "trim": "#FFFFFF",
+    "shorts": "#0F4C81",
+    "socks": "#0F4C81"
+   },
+   "collar": "crew",
+   "thumbnail": "kits/gradient.webp",
+   "thumbnail_exists": true
+  },
+  {
+   "index": 8,
+   "id": "quarters",
+   "name": {
+    "ar": "أرباع",
+    "en": "Quarters"
+   },
+   "colors": {
+    "primary": "#6A1B2A",
+    "secondary": "#F0E6D2",
+    "trim": "#F0E6D2",
+    "shorts": "#6A1B2A",
+    "socks": "#6A1B2A"
+   },
+   "collar": "grandad",
+   "thumbnail": "kits/quarters.webp",
+   "thumbnail_exists": true
+  },
+  {
+   "index": 9,
+   "id": "panels",
+   "name": {
+    "ar": "جوانب",
+    "en": "Side panels"
+   },
+   "colors": {
+    "primary": "#FFFFFF",
+    "secondary": "#121212",
+    "trim": "#121212",
+    "shorts": "#121212",
+    "socks": "#FFFFFF"
+   },
+   "collar": "vee",
+   "thumbnail": "kits/panels.webp",
+   "thumbnail_exists": true
+  }
+ ]
+}

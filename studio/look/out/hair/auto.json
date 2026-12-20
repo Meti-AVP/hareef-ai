@@ -1,0 +1,122 @@
+{
+ "a1": {
+  "tone": {
+   "swatch": 5,
+   "gains": [
+    0.72,
+    0.67,
+    0.66
+   ],
+   "from": "teeth"
+  },
+  "n": 2437,
+  "lab": [
+   35.9,
+   2.7,
+   3.6
+  ],
+  "color": 0,
+  "colorMargin": 12.1,
+  "family": "neutral",
+  "feats": {
+   "top": 0.354,
+   "rough": 0.005,
+   "side": 0.049,
+   "low": 0,
+   "fuzz": 0.345,
+   "amount": 0.232
+  },
+  "style": "buzz",
+  "why": "little hair above the eyes (23% of the face), close to the head"
+ },
+ "a2": {
+  "tone": {
+   "swatch": 5,
+   "gains": [
+    0.8,
+    0.85,
+    0.92
+   ],
+   "from": "eyes"
+  },
+  "n": 3434,
+  "lab": [
+   5.5,
+   1.4,
+   1.7
+  ],
+  "color": 0,
+  "colorMargin": 14.5,
+  "family": "dark",
+  "feats": {
+   "top": 0.387,
+   "rough": 0.005,
+   "side": 0.052,
+   "low": 0,
+   "fuzz": 0.215,
+   "amount": 0.27
+  },
+  "style": "fade_crop",
+  "why": "short hair (27% of the face above the eyes), short sides, smooth"
+ },
+ "b1": {
+  "tone": {
+   "swatch": 1,
+   "gains": [
+    0.77,
+    0.72,
+    0.7
+   ],
+   "from": "teeth"
+  },
+  "n": 3233,
+  "lab": [
+   60.7,
+   4.2,
+   4.8
+  ],
+  "color": 6,
+  "colorMargin": 12.7,
+  "family": "neutral",
+  "feats": {
+   "top": 0.458,
+   "rough": 0.007,
+   "side": 0.07,
+   "low": 0.091,
+   "fuzz": 0.62,
+   "amount": 0.294
+  },
+  "style": "fade_crop",
+  "why": "short hair (29% of the face above the eyes), short sides, smooth"
+ },
+ "b2": {
+  "tone": {
+   "swatch": 1,
+   "gains": [
+    0.72,
+    0.74,
+    0.72
+   ],
+   "from": "teeth"
+  },
+  "n": 4252,
+  "lab": [
+   62.7,
+   8.2,
+   11.5
+  ],
+  "color": 6,
+  "colorMargin": 4.5,
+  "family": "neutral",
+  "feats": {
+   "top": 0.379,
+   "rough": 0.007,
+   "side": 0.087,
+   "low": 0.186,
+   "fuzz": 0.572,
+   "amount": 0.347
+  },
+  "style": "slick_back",
+  "why": "a fuller top (35% of the face), smooth, short sides"
+ }
+}

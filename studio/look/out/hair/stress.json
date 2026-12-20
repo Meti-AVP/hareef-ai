@@ -1,0 +1,1174 @@
+{
+ "a1": {
+  "base": {
+   "color": "black",
+   "lab": [
+    35.9,
+    2.7,
+    3.6
+   ],
+   "margin": 12.1,
+   "n": 2437,
+   "gains": [
+    0.72,
+    0.67,
+    0.66
+   ],
+   "wb": "teeth",
+   "brow": [
+    13.6,
+    2.9,
+    2.5
+   ],
+   "browColor": "black",
+   "dark": [
+    24.5,
+    2.5,
+    2.8
+   ],
+   "skinL": 64.4,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "exposure x0.5": {
+   "color": "black",
+   "lab": [
+    36,
+    2.9,
+    3.8
+   ],
+   "margin": 12,
+   "n": 2437,
+   "gains": [
+    1.45,
+    1.34,
+    1.32
+   ],
+   "wb": "teeth",
+   "brow": [
+    13.6,
+    2.9,
+    2.4
+   ],
+   "browColor": "black",
+   "dark": [
+    24.6,
+    2.6,
+    2.9
+   ],
+   "skinL": 64.5,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "exposure x2": {
+   "color": "grey",
+   "lab": [
+    58.4,
+    2.2,
+    4.1
+   ],
+   "margin": 10.4,
+   "n": 2437,
+   "gains": [
+    1,
+    1,
+    1
+   ],
+   "wb": "none",
+   "brow": [
+    26.4,
+    3.2,
+    3.1
+   ],
+   "browColor": "black",
+   "dark": [
+    41.9,
+    2.2,
+    3.1
+   ],
+   "skinL": 94,
+   "proposed": "black",
+   "proposedWhy": "neutral, well below his skin L"
+  },
+  "warm": {
+   "color": "black",
+   "lab": [
+    36.2,
+    3.7,
+    4.3
+   ],
+   "margin": 11.3,
+   "n": 2437,
+   "gains": [
+    0.61,
+    0.67,
+    0.93
+   ],
+   "wb": "teeth",
+   "brow": [
+    13.7,
+    3.4,
+    2.9
+   ],
+   "browColor": "black",
+   "dark": [
+    24.7,
+    3.3,
+    3.4
+   ],
+   "skinL": 64.8,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "cool": {
+   "color": "black",
+   "lab": [
+    36.6,
+    1.9,
+    1.5
+   ],
+   "margin": 11.4,
+   "n": 2437,
+   "gains": [
+    0.88,
+    0.71,
+    0.6
+   ],
+   "wb": "teeth",
+   "brow": [
+    14,
+    2.4,
+    1.4
+   ],
+   "browColor": "black",
+   "dark": [
+    25.1,
+    1.8,
+    1.3
+   ],
+   "skinL": 65.3,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "no white ref": {
+   "color": "black",
+   "lab": [
+    43,
+    1.8,
+    3.2
+   ],
+   "margin": 5,
+   "n": 2437,
+   "gains": [
+    1,
+    1,
+    1
+   ],
+   "wb": "teeth",
+   "brow": [
+    17.6,
+    2.5,
+    2.4
+   ],
+   "browColor": "black",
+   "dark": [
+    30,
+    1.8,
+    2.5
+   ],
+   "skinL": 64.4,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "rim light": {
+   "color": "grey",
+   "lab": [
+    49.4,
+    4.4,
+    6.5
+   ],
+   "margin": 1.4,
+   "n": 2437,
+   "gains": [
+    0.72,
+    0.67,
+    0.66
+   ],
+   "wb": "teeth",
+   "brow": [
+    13.6,
+    2.9,
+    2.5
+   ],
+   "browColor": "black",
+   "dark": [
+    36.8,
+    4.1,
+    5.4
+   ],
+   "skinL": 64.4,
+   "proposed": "black",
+   "proposedWhy": "neutral, well below his skin L"
+  },
+  "scalp 35%": {
+   "color": "grey",
+   "lab": [
+    49.5,
+    5.5,
+    9.1
+   ],
+   "margin": 1.5,
+   "n": 2437,
+   "gains": [
+    0.72,
+    0.67,
+    0.66
+   ],
+   "wb": "teeth",
+   "brow": [
+    13.6,
+    2.9,
+    2.5
+   ],
+   "browColor": "black",
+   "dark": [
+    31.4,
+    2.9,
+    3.6
+   ],
+   "skinL": 64.4,
+   "proposed": "black",
+   "proposedWhy": "neutral, well below his skin L"
+  },
+  "mask eroded 3": {
+   "color": "black",
+   "lab": [
+    24,
+    2,
+    1.7
+   ],
+   "margin": 16.1,
+   "n": 313,
+   "gains": [
+    0.72,
+    0.67,
+    0.66
+   ],
+   "wb": "teeth",
+   "brow": [
+    13.6,
+    2.9,
+    2.5
+   ],
+   "browColor": "black",
+   "dark": [
+    16.6,
+    1.7,
+    1.5
+   ],
+   "skinL": 64.4,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "mask eroded 6": {
+   "color": "null -> black (default)",
+   "lab": null,
+   "n": 0,
+   "gains": [
+    0.72,
+    0.67,
+    0.66
+   ],
+   "wb": "teeth",
+   "brow": [
+    13.6,
+    2.9,
+    2.5
+   ],
+   "browColor": "black",
+   "dark": null,
+   "skinL": 64.4,
+   "proposed": "black",
+   "proposedWhy": "too little hair: from his eyebrows"
+  }
+ },
+ "a2": {
+  "base": {
+   "color": "black",
+   "lab": [
+    5.5,
+    1.4,
+    1.7
+   ],
+   "margin": 14.5,
+   "n": 3434,
+   "gains": [
+    0.8,
+    0.85,
+    0.92
+   ],
+   "wb": "eyes",
+   "brow": [
+    2.5,
+    0.7,
+    0.8
+   ],
+   "browColor": "black",
+   "dark": [
+    2,
+    0.5,
+    0.5
+   ],
+   "skinL": 64.6,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "exposure x0.5": {
+   "color": "black",
+   "lab": [
+    5.5,
+    1.5,
+    1.7
+   ],
+   "margin": 14.5,
+   "n": 3434,
+   "gains": [
+    1.6,
+    1.7,
+    1.83
+   ],
+   "wb": "eyes",
+   "brow": [
+    2.6,
+    0.8,
+    0.8
+   ],
+   "browColor": "black",
+   "dark": [
+    2.1,
+    0.4,
+    0.6
+   ],
+   "skinL": 64.6,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "exposure x2": {
+   "color": "black",
+   "lab": [
+    7.6,
+    2.7,
+    3.8
+   ],
+   "margin": 12.4,
+   "n": 3434,
+   "gains": [
+    0.61,
+    0.56,
+    0.51
+   ],
+   "wb": "eyes",
+   "brow": [
+    3.4,
+    1.4,
+    1.9
+   ],
+   "browColor": "black",
+   "dark": [
+    2.7,
+    0.9,
+    1.3
+   ],
+   "skinL": 70.4,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "warm": {
+   "color": "black",
+   "lab": [
+    5.8,
+    2,
+    2
+   ],
+   "margin": 14.2,
+   "n": 3434,
+   "gains": [
+    0.71,
+    0.87,
+    1.32
+   ],
+   "wb": "eyes",
+   "brow": [
+    2.6,
+    1,
+    1
+   ],
+   "browColor": "black",
+   "dark": [
+    2.1,
+    0.7,
+    0.7
+   ],
+   "skinL": 66,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "cool": {
+   "color": "black",
+   "lab": [
+    5.6,
+    1.6,
+    1.5
+   ],
+   "margin": 14.4,
+   "n": 3434,
+   "gains": [
+    1,
+    0.85,
+    0.77
+   ],
+   "wb": "eyes",
+   "brow": [
+    2.5,
+    0.8,
+    0.7
+   ],
+   "browColor": "black",
+   "dark": [
+    2,
+    0.6,
+    0.3
+   ],
+   "skinL": 64.7,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "no white ref": {
+   "color": "black",
+   "lab": [
+    6.6,
+    1.9,
+    2.6
+   ],
+   "margin": 13.4,
+   "n": 3434,
+   "gains": [
+    1,
+    1,
+    1
+   ],
+   "wb": "eyes",
+   "brow": [
+    3,
+    1,
+    1.2
+   ],
+   "browColor": "black",
+   "dark": [
+    2.4,
+    0.7,
+    0.8
+   ],
+   "skinL": 64.6,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "rim light": {
+   "color": "black",
+   "lab": [
+    10.5,
+    2.5,
+    3.2
+   ],
+   "margin": 9.5,
+   "n": 3434,
+   "gains": [
+    0.8,
+    0.85,
+    0.92
+   ],
+   "wb": "eyes",
+   "brow": [
+    2.5,
+    0.7,
+    0.8
+   ],
+   "browColor": "black",
+   "dark": [
+    4.3,
+    1.3,
+    1.3
+   ],
+   "skinL": 64.6,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "scalp 35%": {
+   "color": "black",
+   "lab": [
+    14.5,
+    3.7,
+    5.3
+   ],
+   "margin": 5.5,
+   "n": 3434,
+   "gains": [
+    0.8,
+    0.85,
+    0.92
+   ],
+   "wb": "eyes",
+   "brow": [
+    2.5,
+    0.7,
+    0.8
+   ],
+   "browColor": "black",
+   "dark": [
+    3.7,
+    0.9,
+    0.9
+   ],
+   "skinL": 64.6,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "mask eroded 3": {
+   "color": "black",
+   "lab": [
+    2.7,
+    0.7,
+    0.6
+   ],
+   "margin": 17.3,
+   "n": 713,
+   "gains": [
+    0.8,
+    0.85,
+    0.92
+   ],
+   "wb": "eyes",
+   "brow": [
+    2.5,
+    0.7,
+    0.8
+   ],
+   "browColor": "black",
+   "dark": [
+    1,
+    0.3,
+    0.3
+   ],
+   "skinL": 64.6,
+   "proposed": "black",
+   "proposedWhy": "as now"
+  },
+  "mask eroded 6": {
+   "color": "null -> black (default)",
+   "lab": null,
+   "n": 0,
+   "gains": [
+    0.8,
+    0.85,
+    0.92
+   ],
+   "wb": "eyes",
+   "brow": [
+    2.5,
+    0.7,
+    0.8
+   ],
+   "browColor": "black",
+   "dark": null,
+   "skinL": 64.6,
+   "proposed": "black",
+   "proposedWhy": "too little hair: from his eyebrows"
+  }
+ },
+ "b1": {
+  "base": {
+   "color": "grey",
+   "lab": [
+    60.7,
+    4.2,
+    4.8
+   ],
+   "margin": 12.7,
+   "n": 3233,
+   "gains": [
+    0.77,
+    0.72,
+    0.7
+   ],
+   "wb": "teeth",
+   "brow": [
+    49.3,
+    11.8,
+    13.6
+   ],
+   "browColor": "light_brown",
+   "dark": [
+    55.8,
+    6.3,
+    8.1
+   ],
+   "skinL": 69.3,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "exposure x0.5": {
+   "color": "grey",
+   "lab": [
+    60.7,
+    4.9,
+    5.1
+   ],
+   "margin": 12.7,
+   "n": 3233,
+   "gains": [
+    1.57,
+    1.43,
+    1.39
+   ],
+   "wb": "teeth",
+   "brow": [
+    49.4,
+    12.7,
+    14
+   ],
+   "browColor": "light_brown",
+   "dark": [
+    55.8,
+    7,
+    8.2
+   ],
+   "skinL": 69.4,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "exposure x2": {
+   "color": "grey",
+   "lab": [
+    91.2,
+    3.4,
+    4.6
+   ],
+   "margin": 20.7,
+   "n": 3233,
+   "gains": [
+    1,
+    1,
+    1
+   ],
+   "wb": "none",
+   "brow": [
+    75.1,
+    14.2,
+    17.2
+   ],
+   "browColor": "dark_blonde",
+   "dark": [
+    84.3,
+    6.9,
+    9.4
+   ],
+   "skinL": 98.7,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "warm": {
+   "color": "grey",
+   "lab": [
+    61.5,
+    4.3,
+    5.8
+   ],
+   "margin": 13.5,
+   "n": 3233,
+   "gains": [
+    0.64,
+    0.74,
+    1
+   ],
+   "wb": "teeth",
+   "brow": [
+    49.9,
+    11.9,
+    14.6
+   ],
+   "browColor": "light_brown",
+   "dark": [
+    56.5,
+    6.4,
+    9.1
+   ],
+   "skinL": 70,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "cool": {
+   "color": "grey",
+   "lab": [
+    68.3,
+    0.4,
+    -7.4
+   ],
+   "margin": 16.1,
+   "n": 3233,
+   "gains": [
+    1,
+    1,
+    1
+   ],
+   "wb": "none",
+   "brow": [
+    55.2,
+    7.1,
+    4.4
+   ],
+   "browColor": "grey",
+   "dark": [
+    62.6,
+    2,
+    -2.7
+   ],
+   "skinL": 77.1,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "no white ref": {
+   "color": "grey",
+   "lab": [
+    69.2,
+    3.1,
+    3.5
+   ],
+   "margin": 20.2,
+   "n": 3233,
+   "gains": [
+    1,
+    1,
+    1
+   ],
+   "wb": "teeth",
+   "brow": [
+    56.3,
+    11.3,
+    13.6
+   ],
+   "browColor": "light_brown",
+   "dark": [
+    63.6,
+    5.3,
+    7.3
+   ],
+   "skinL": 69.3,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "rim light": {
+   "color": "grey",
+   "lab": [
+    88.3,
+    1.8,
+    2.9
+   ],
+   "margin": 23.1,
+   "n": 3233,
+   "gains": [
+    0.77,
+    0.72,
+    0.7
+   ],
+   "wb": "teeth",
+   "brow": [
+    49.3,
+    11.8,
+    13.6
+   ],
+   "browColor": "light_brown",
+   "dark": [
+    61.9,
+    5.4,
+    8
+   ],
+   "skinL": 69.3,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "scalp 35%": {
+   "color": "grey",
+   "lab": [
+    65.2,
+    5.5,
+    5.5
+   ],
+   "margin": 15.1,
+   "n": 3233,
+   "gains": [
+    0.77,
+    0.72,
+    0.7
+   ],
+   "wb": "teeth",
+   "brow": [
+    49.3,
+    11.8,
+    13.6
+   ],
+   "browColor": "light_brown",
+   "dark": [
+    58.8,
+    4.9,
+    5.5
+   ],
+   "skinL": 69.3,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "mask eroded 3": {
+   "color": "grey",
+   "lab": [
+    64.5,
+    4.9,
+    4
+   ],
+   "margin": 16.5,
+   "n": 525,
+   "gains": [
+    0.77,
+    0.72,
+    0.7
+   ],
+   "wb": "teeth",
+   "brow": [
+    49.3,
+    11.8,
+    13.6
+   ],
+   "browColor": "light_brown",
+   "dark": [
+    60.7,
+    4.8,
+    3.9
+   ],
+   "skinL": 69.3,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "mask eroded 6": {
+   "color": "null -> black (default)",
+   "lab": null,
+   "n": 0,
+   "gains": [
+    0.77,
+    0.72,
+    0.7
+   ],
+   "wb": "teeth",
+   "brow": [
+    49.3,
+    11.8,
+    13.6
+   ],
+   "browColor": "light_brown",
+   "dark": null,
+   "skinL": 69.3,
+   "proposed": "light_brown",
+   "proposedWhy": "too little hair: from his eyebrows"
+  }
+ },
+ "b2": {
+  "base": {
+   "color": "grey",
+   "lab": [
+    62.7,
+    8.2,
+    11.5
+   ],
+   "margin": 4.5,
+   "n": 4252,
+   "gains": [
+    0.72,
+    0.74,
+    0.72
+   ],
+   "wb": "teeth",
+   "brow": [
+    38.6,
+    14.1,
+    15.2
+   ],
+   "browColor": "auburn",
+   "dark": [
+    48.7,
+    8.2,
+    14.6
+   ],
+   "skinL": 68.8,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "exposure x0.5": {
+   "color": "grey",
+   "lab": [
+    62.7,
+    7.7,
+    11.8
+   ],
+   "margin": 4.5,
+   "n": 4252,
+   "gains": [
+    1.43,
+    1.49,
+    1.43
+   ],
+   "wb": "teeth",
+   "brow": [
+    38.7,
+    13.9,
+    15.3
+   ],
+   "browColor": "auburn",
+   "dark": [
+    48.8,
+    7.7,
+    14.7
+   ],
+   "skinL": 68.8,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "exposure x2": {
+   "color": "grey",
+   "lab": [
+    92,
+    6.7,
+    11.8
+   ],
+   "margin": 12.3,
+   "n": 4252,
+   "gains": [
+    1,
+    1,
+    1
+   ],
+   "wb": "none",
+   "brow": [
+    60.3,
+    20.9,
+    20.7
+   ],
+   "browColor": "auburn",
+   "dark": [
+    74.5,
+    12.6,
+    19.5
+   ],
+   "skinL": 96.2,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "warm": {
+   "color": "grey",
+   "lab": [
+    63.1,
+    10,
+    12.2
+   ],
+   "margin": 2,
+   "n": 4252,
+   "gains": [
+    0.61,
+    0.74,
+    1.03
+   ],
+   "wb": "teeth",
+   "brow": [
+    39,
+    15.5,
+    15.8
+   ],
+   "browColor": "auburn",
+   "dark": [
+    49.1,
+    9.7,
+    15.2
+   ],
+   "skinL": 68.5,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "cool": {
+   "color": "grey",
+   "lab": [
+    66,
+    7.1,
+    9.3
+   ],
+   "margin": 9.3,
+   "n": 4252,
+   "gains": [
+    0.97,
+    0.85,
+    0.7
+   ],
+   "wb": "teeth",
+   "brow": [
+    40.7,
+    13.3,
+    13.8
+   ],
+   "browColor": "brown",
+   "dark": [
+    51.4,
+    7.2,
+    13.1
+   ],
+   "skinL": 72.2,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "no white ref": {
+   "color": "grey",
+   "lab": [
+    71.3,
+    10.2,
+    12
+   ],
+   "margin": 4.9,
+   "n": 4252,
+   "gains": [
+    1,
+    1,
+    1
+   ],
+   "wb": "teeth",
+   "brow": [
+    44.6,
+    16.5,
+    16.5
+   ],
+   "browColor": "auburn",
+   "dark": [
+    55.8,
+    10,
+    15.7
+   ],
+   "skinL": 68.8,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "rim light": {
+   "color": "grey",
+   "lab": [
+    86.5,
+    -1.4,
+    5.7
+   ],
+   "margin": 20.2,
+   "n": 4252,
+   "gains": [
+    0.72,
+    0.74,
+    0.72
+   ],
+   "wb": "teeth",
+   "brow": [
+    38.6,
+    14.1,
+    15.2
+   ],
+   "browColor": "auburn",
+   "dark": [
+    60,
+    7.3,
+    12.2
+   ],
+   "skinL": 68.8,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "scalp 35%": {
+   "color": "light_brown",
+   "lab": [
+    67.1,
+    18,
+    15.2
+   ],
+   "margin": 0.4,
+   "n": 4252,
+   "gains": [
+    0.72,
+    0.74,
+    0.72
+   ],
+   "wb": "teeth",
+   "brow": [
+    38.6,
+    14.1,
+    15.2
+   ],
+   "browColor": "auburn",
+   "dark": [
+    58.6,
+    8.2,
+    13.2
+   ],
+   "skinL": 68.8,
+   "proposed": "grey",
+   "proposedWhy": "warm middle, neutral darker half"
+  },
+  "mask eroded 3": {
+   "color": "grey",
+   "lab": [
+    64.4,
+    9.5,
+    10.5
+   ],
+   "margin": 5,
+   "n": 874,
+   "gains": [
+    0.72,
+    0.74,
+    0.72
+   ],
+   "wb": "teeth",
+   "brow": [
+    38.6,
+    14.1,
+    15.2
+   ],
+   "browColor": "auburn",
+   "dark": [
+    43.5,
+    8,
+    12.6
+   ],
+   "skinL": 68.8,
+   "proposed": "grey",
+   "proposedWhy": "as now"
+  },
+  "mask eroded 6": {
+   "color": "null -> black (default)",
+   "lab": null,
+   "n": 0,
+   "gains": [
+    0.72,
+    0.74,
+    0.72
+   ],
+   "wb": "teeth",
+   "brow": [
+    38.6,
+    14.1,
+    15.2
+   ],
+   "browColor": "auburn",
+   "dark": null,
+   "skinL": 68.8,
+   "proposed": "auburn",
+   "proposedWhy": "too little hair: from his eyebrows"
+  }
+ }
+}

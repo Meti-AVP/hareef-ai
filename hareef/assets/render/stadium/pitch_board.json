@@ -1,0 +1,137 @@
+{
+  "image": "pitch_board.webp",
+  "width": 1200,
+  "height": 1600,
+  "coords": "x from the left edge 0..1, y from the top edge 0..1 of the image; px across the pitch 0..1 (1 = right touchline when attacking upward), py 0 = own goal line .. 1 = opponent goal line",
+  "pitch_m": {
+    "length": 105,
+    "width": 68
+  },
+  "corners": {
+    "own_left": [
+      0.0834,
+      0.88094
+    ],
+    "own_right": [
+      0.9166,
+      0.88094
+    ],
+    "opp_right": [
+      0.84265,
+      0.15536
+    ],
+    "opp_left": [
+      0.15735,
+      0.15536
+    ]
+  },
+  "centre": [
+    0.5,
+    0.48281
+  ],
+  "penalty_spots": {
+    "own": [
+      0.5,
+      0.79056
+    ],
+    "opp": [
+      0.5,
+      0.21906
+    ]
+  },
+  "positions": {
+    "GK": {
+      "px": 0.5,
+      "py": 0.06,
+      "x": 0.5,
+      "y": 0.82868
+    },
+    "RB": {
+      "px": 0.86,
+      "py": 0.26,
+      "x": 0.78402,
+      "y": 0.66376
+    },
+    "RCB": {
+      "px": 0.63,
+      "py": 0.2,
+      "x": 0.60384,
+      "y": 0.7118
+    },
+    "LCB": {
+      "px": 0.37,
+      "py": 0.2,
+      "x": 0.39616,
+      "y": 0.7118
+    },
+    "LB": {
+      "px": 0.14,
+      "py": 0.26,
+      "x": 0.21598,
+      "y": 0.66376
+    },
+    "DM": {
+      "px": 0.5,
+      "py": 0.38,
+      "x": 0.5,
+      "y": 0.57112
+    },
+    "RCM": {
+      "px": 0.7,
+      "py": 0.52,
+      "x": 0.64983,
+      "y": 0.46849
+    },
+    "LCM": {
+      "px": 0.3,
+      "py": 0.52,
+      "x": 0.35017,
+      "y": 0.46849
+    },
+    "RW": {
+      "px": 0.84,
+      "py": 0.74,
+      "x": 0.74428,
+      "y": 0.31803
+    },
+    "LW": {
+      "px": 0.16,
+      "py": 0.74,
+      "x": 0.25572,
+      "y": 0.31803
+    },
+    "ST": {
+      "px": 0.5,
+      "py": 0.86,
+      "x": 0.5,
+      "y": 0.24103
+    }
+  },
+  "homography_pitch_to_image": [
+    [
+      0.8332,
+      0.1079089,
+      0.0834
+    ],
+    [
+      -0.0,
+      -0.6920505,
+      0.88094
+    ],
+    [
+      -0.0,
+      0.2158179,
+      1.0
+    ]
+  ],
+  "homography_note": "[x*w, y*w, w] = H . [px, py, 1]; use it to place any other pitch position (max error vs the camera projection: 0.00001)",
+  "camera": {
+    "lens_mm": 90.0,
+    "location": [
+      0.0,
+      -170.258,
+      248.711
+    ],
+    "elevation_deg": 56.0
+  }
+}

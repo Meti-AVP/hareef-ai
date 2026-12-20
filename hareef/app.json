@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Hareef",
+    "slug": "hareef",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/brand/icon_1024.png",
+    "scheme": "hareef",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "ios": {
+      "bundleIdentifier": "com.syra.hareef",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Hareef needs your match videos so analysts can rate your game.",
+        "NSCameraUsageDescription": "Record a match clip to get rated.",
+        "NSMicrophoneUsageDescription": "Record audio with your match clip.",
+        "NSMotionUsageDescription": "Tilt your player card."
+      },
+      "icon": "./assets/hareef.icon"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/brand/splash_mark.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.syra.hareef"
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#000000",
+          "image": "./assets/brand/splash_mark.png",
+          "imageWidth": 140
+        }
+      ],
+      "expo-video",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Hareef needs your match videos so analysts can rate your game."
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

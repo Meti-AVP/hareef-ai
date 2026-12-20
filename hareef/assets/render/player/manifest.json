@@ -1,0 +1,618 @@
+[
+  {
+    "file": "boots_pair_chalk.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Pair of boots, white leather, graphite heel, lime studs, three-quarter product shot (light studio)",
+    "notes": ""
+  },
+  {
+    "file": "boots_pair_onyx.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": true,
+    "description": "Pair of boots in black with lime studs and rim light (dark)",
+    "notes": ""
+  },
+  {
+    "file": "boot_side_chalk.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Single boot in side profile (light studio)",
+    "notes": ""
+  },
+  {
+    "file": "boot_sole_chalk.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Soleplate with lime studs (light studio)",
+    "notes": ""
+  },
+  {
+    "file": "figure_celebrate_dark.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Player, celebration, arms up. Black kit with green (#21A341) trim, onyx boots; soft neutral key, green and white rim lights; transparent background, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks. No emissive parts. Alpha verified (85% fully transparent)."
+  },
+  {
+    "file": "figure_celebrate_light.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Player, celebration, arms up. White kit with graphite trim, chalk boots, light studio, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks."
+  },
+  {
+    "file": "figure_dribble_dark.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Player, running with the ball close to the right foot. Black kit with green (#21A341) trim, onyx boots; soft neutral key, green and white rim lights; transparent background, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks. No emissive parts. Alpha verified (82% fully transparent)."
+  },
+  {
+    "file": "figure_dribble_light.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Player, running with the ball close to the right foot. White kit with graphite trim, chalk boots, light studio, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks."
+  },
+  {
+    "file": "figure_stand_dark.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Player, confident stand, weight on the left leg, right boot resting on the ball. Black kit with green (#21A341) trim, onyx boots; soft neutral key, green and white rim lights; transparent background, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks. No emissive parts. Alpha verified (84% fully transparent)."
+  },
+  {
+    "file": "figure_stand_light.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Player, confident stand, weight on the left leg, right boot resting on the ball. White kit with graphite trim, chalk boots, light studio, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks."
+  },
+  {
+    "file": "figure_strike_l_dark.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Player, the instant before striking the ball with the left foot (mirror of strike_r). Black kit with green (#21A341) trim, onyx boots; soft neutral key, green and white rim lights; transparent background, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks. No emissive parts. Alpha verified (84% fully transparent)."
+  },
+  {
+    "file": "figure_strike_l_light.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Player, the instant before striking the ball with the left foot (mirror of strike_r). White kit with graphite trim, chalk boots, light studio, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks."
+  },
+  {
+    "file": "figure_strike_r_dark.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Player, the instant before striking the ball with the right foot. Black kit with green (#21A341) trim, onyx boots; soft neutral key, green and white rim lights; transparent background, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks. No emissive parts. Alpha verified (84% fully transparent)."
+  },
+  {
+    "file": "figure_strike_r_light.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Player, the instant before striking the ball with the right foot. White kit with graphite trim, chalk boots, light studio, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks."
+  },
+  {
+    "file": "footmap_left.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Foot map: the player's LEFT sock and boot lit green (#21A341).",
+    "notes": "Player from the front in a calm stance (his right leg is on the LEFT of the picture). Identical framing across right / left / neutral. The green comes from lights linked to one sock and boot only; nothing glows. Alpha verified (84% fully transparent)."
+  },
+  {
+    "file": "footmap_neutral.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Foot map: neutral, no leg lit.",
+    "notes": "Player from the front in a calm stance (his right leg is on the LEFT of the picture). Identical framing across right / left / neutral. The green comes from lights linked to one sock and boot only; nothing glows. Alpha verified (84% fully transparent)."
+  },
+  {
+    "file": "footmap_right.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Foot map: the player's RIGHT sock and boot lit green (#21A341).",
+    "notes": "Player from the front in a calm stance (his right leg is on the LEFT of the picture). Identical framing across right / left / neutral. The green comes from lights linked to one sock and boot only; nothing glows. Alpha verified (84% fully transparent)."
+  },
+  {
+    "file": "foot_dark_both.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": true,
+    "description": "Dark version: both boots equal (dark)",
+    "notes": ""
+  },
+  {
+    "file": "foot_dark_left.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": true,
+    "description": "Dark version: LEFT boot is the hero (dark)",
+    "notes": ""
+  },
+  {
+    "file": "foot_dark_right.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": true,
+    "description": "Dark version: RIGHT boot is the hero (player's own right) (dark)",
+    "notes": ""
+  },
+  {
+    "file": "foot_light_both.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Same framing: both boots equal (light studio)",
+    "notes": ""
+  },
+  {
+    "file": "foot_light_left.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Same framing: LEFT boot is the hero (light studio)",
+    "notes": ""
+  },
+  {
+    "file": "foot_light_right.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Looking down at the player's feet and ball: RIGHT boot is the hero (player's own right) (light studio)",
+    "notes": ""
+  },
+  {
+    "file": "figure_turn_00.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 1 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_01.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 2 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_02.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 3 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_03.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 4 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_04.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 5 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_05.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 6 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_06.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 7 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_07.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 8 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_08.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 9 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_09.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 10 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_10.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 11 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_11.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 12 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_12.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 13 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_13.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 14 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_14.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 15 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_15.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 16 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_16.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 17 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_17.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 18 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_18.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 19 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_19.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 20 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_20.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 21 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_21.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 22 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_22.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 23 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "figure_turn_23.webp",
+    "width": 960,
+    "height": 1200,
+    "transparent": false,
+    "description": "Turntable of the kitted player (stand pose, foot on the ball), frame 24 of 24: the camera orbits 15 degrees per frame around him standing on a glossy black floor inside a ring of green (#21A341) light.",
+    "notes": "Opaque, 960x1200, pure black that reaches #000 at every frame edge (a soft edge falloff is applied at delivery; the PNG master is the raw render). The ring, its reflection and the contact shadow are part of the 3D scene."
+  },
+  {
+    "file": "boot_turn_00.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_01.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_02.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_03.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_04.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_05.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_06.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_07.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_08.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_09.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_10.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_11.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_12.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_13.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_14.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_15.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_16.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_17.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_18.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_19.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_20.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_21.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_22.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "boot_turn_23.webp",
+    "width": 640,
+    "height": 640,
+    "transparent": true,
+    "description": "Turntable frame of one boot, 24 frames in a full turn",
+    "notes": ""
+  },
+  {
+    "file": "figure_tackle_light.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Player, low, balanced defensive stance, tackling foot toward the ball. White kit with graphite trim, chalk boots, light studio, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks."
+  },
+  {
+    "file": "figure_tackle_dark.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Player, low, balanced defensive stance, tackling foot toward the ball. Black kit with green (#21A341) trim, onyx boots; soft neutral key, green and white rim lights; transparent background, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks. No emissive parts. Alpha verified (77% fully transparent)."
+  },
+  {
+    "file": "figure_sprint_light.webp",
+    "width": 1400,
+    "height": 1400,
+    "transparent": false,
+    "description": "Player, full stride sprint, no ball. White kit with graphite trim, chalk boots, light studio, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks."
+  },
+  {
+    "file": "figure_sprint_dark.webp",
+    "width": 1200,
+    "height": 1500,
+    "transparent": true,
+    "description": "Player, full stride sprint, no ball. Black kit with green (#21A341) trim, onyx boots; soft neutral key, green and white rim lights; transparent background, full body.",
+    "notes": "Realistic young Egyptian footballer (MakeHuman/MPFB2 CC0 body, our own skin shader, strand hair, kit generated from the body, HAREEF boots), posed from retargeted CMU motion capture. No crests, sponsors or maker marks. No emissive parts. Alpha verified (84% fully transparent)."
+  },
+  {
+    "file": "feet_pair_base.webp",
+    "width": 1400,
+    "height": 1000,
+    "transparent": true,
+    "description": "Right-versus-left hero, base layer: onyx boots, softly lit so the form reads on black.",
+    "notes": "Pair of boots upright, toes toward the viewer, seen from a little above the front, no ball. Mirror view: the boot in the RIGHT half of the picture stands for the player's right foot (the pair keeps its natural arrangement, big-toe sides toward the centre). Neither boot crosses the vertical centre line. Same camera for base and lit, made to be revealed one over the other. Alpha verified (71% fully transparent). Centre column verified empty."
+  },
+  {
+    "file": "feet_pair_lit.webp",
+    "width": 1400,
+    "height": 1000,
+    "transparent": true,
+    "description": "Right-versus-left hero, lit layer: the same boots full of lime light, studs glowing.",
+    "notes": "Pair of boots upright, toes toward the viewer, seen from a little above the front, no ball. Mirror view: the boot in the RIGHT half of the picture stands for the player's right foot (the pair keeps its natural arrangement, big-toe sides toward the centre). Neither boot crosses the vertical centre line. Same camera for base and lit, made to be revealed one over the other. Alpha verified (71% fully transparent). Centre column verified empty."
+  }
+]

@@ -1,0 +1,102 @@
+{
+ "a1": {
+  "file": "cut_a1.png",
+  "ms": 1467,
+  "steps": {
+   "face": 97,
+   "frame": 72,
+   "seg": 414,
+   "refine": 523,
+   "fg": 224,
+   "prep": 107
+  },
+  "pose": {
+   "yaw": 2,
+   "pitch": 2,
+   "roll": -0.6
+  },
+  "scale": 0.976,
+  "eyeChinPx": 202,
+  "iodPx": 101,
+  "chinPerIod": 2.004,
+  "faceLum": 0.57,
+  "gamma": 1,
+  "bottom": 103.9,
+  "soft": false
+ },
+ "a2": {
+  "file": "cut_a2.png",
+  "ms": 1171,
+  "steps": {
+   "face": 70,
+   "frame": 23,
+   "seg": 326,
+   "refine": 445,
+   "fg": 212,
+   "prep": 70
+  },
+  "pose": {
+   "yaw": -1,
+   "pitch": 11,
+   "roll": -1.7
+  },
+  "scale": 0.597,
+  "eyeChinPx": 322,
+  "iodPx": 169,
+  "chinPerIod": 1.904,
+  "faceLum": 0.392,
+  "gamma": 1,
+  "bottom": 90.3,
+  "soft": false
+ },
+ "b1": {
+  "file": "cut_b1.png",
+  "ms": 1258,
+  "steps": {
+   "face": 72,
+   "frame": 52,
+   "seg": 332,
+   "refine": 451,
+   "fg": 210,
+   "prep": 101
+  },
+  "pose": {
+   "yaw": 0,
+   "pitch": 11,
+   "roll": 1
+  },
+  "scale": 0.802,
+  "eyeChinPx": 246,
+  "iodPx": 123,
+  "chinPerIod": 2.001,
+  "faceLum": 0.699,
+  "gamma": 1.162,
+  "bottom": 103.9,
+  "soft": false
+ },
+ "b2": {
+  "file": "cut_b2.png",
+  "ms": 1339,
+  "steps": {
+   "face": 38,
+   "frame": 33,
+   "seg": 402,
+   "refine": 482,
+   "fg": 232,
+   "prep": 121
+  },
+  "pose": {
+   "yaw": 2,
+   "pitch": 7,
+   "roll": 3.2
+  },
+  "scale": 0.807,
+  "eyeChinPx": 240,
+  "iodPx": 124,
+  "chinPerIod": 1.937,
+  "faceLum": 0.541,
+  "gamma": 1,
+  "bottom": 103.9,
+  "soft": false
+ }
+}

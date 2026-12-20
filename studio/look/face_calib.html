@@ -1,0 +1,180 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>face calibration</title>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+</head>
+<body style="margin:0;background:#111">
+<script type="module">
+// Offline, once per player.glb: where MediaPipe's 478 face landmarks sit on our head (face_calib.mjs drives this).
+// The head is rendered front-on with its own skin, the same Face Landmarker the app uses finds the landmarks on the
+// render, and each one is ray-cast onto the skin mesh: triangle + barycentric + UV. Everything is local files.
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+let faceLm = null, vision = null;
+async function landmarker() {
+  if (faceLm) return faceLm;
+  vision = await import('/mp/vision_bundle.mjs');
+  const fs = await vision.FilesetResolver.forVisionTasks(location.origin + '/mp/wasm');
+  faceLm = await vision.FaceLandmarker.createFromOptions(fs, {
+    baseOptions: { modelAssetPath: '/models/face_landmarker.task', delegate: 'CPU' }, canvas: document.createElement('canvas'),
+    runningMode: 'IMAGE', numFaces: 1, minFaceDetectionConfidence: 0.3, minFacePresenceConfidence: 0.3,
+    outputFaceBlendshapes: true, outputFacialTransformationMatrixes: true,
+  });
+  return faceLm;
+}
+
+/** MediaPipe's tesselation edges come in triangle order (a-b, b-c, c-a): rebuild the triangles */
+function triangles() {
+  const E = vision.FaceLandmarker.FACE_LANDMARKS_TESSELATION, T = [];
+  let bad = 0;
+  for (let i = 0; i + 2 < E.length; i += 3) {
+    const a = E[i], b = E[i + 1], c = E[i + 2];
+    if (a.end !== b.start || b.end !== c.start || c.end !== a.start) { bad++; continue; }
+    T.push(a.start, b.start, c.start);
+  }
+  return { T, bad, edges: E.length };
+}
+
+/** our head front-on (orthographic, its own skin, no hair), the render calibrate() and reference() work on */
+async function front(opts) {
+  const size = opts.size || 1024, half = opts.half || 0.13;
+  const gltf = await new GLTFLoader().loadAsync('/player.glb');
+  const root = gltf.scene;
+  root.traverse((o) => {
+    if (/^cards_/.test(o.name)) o.visible = false;
+    if (o.isMesh) o.frustumCulled = false;
+  });
+  root.updateMatrixWorld(true);
+  const head = root.getObjectByName('head');
+  const hp = head.getWorldPosition(new THREE.Vector3());
+  // the skin primitives (GLTFLoader drops the dots from node names, so go by material)
+  const skins = [];
+  root.traverse((o) => { if (o.isMesh && o.material && o.material.name === 'GLB_Skin') skins.push(o); });
+  const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  r.setSize(size, size, false);
+  r.outputColorSpace = THREE.SRGBColorSpace;
+  r.toneMapping = THREE.NeutralToneMapping;
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(opts.bg || '#9aa0a6');
+  scene.add(root, new THREE.HemisphereLight(0xffffff, 0x404040, 1.6));
+  const key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(0.3, hp.y + 0.6, 2); scene.add(key);
+  const cy = hp.y + (opts.dy ?? 0.07);
+  const cam = new THREE.OrthographicCamera(-half, half, half, -half, 0.01, 10);
+  cam.position.set(hp.x, cy, 3); cam.lookAt(hp.x, cy, 0);
+  r.render(scene, cam);
+  const cv = document.createElement('canvas'); cv.width = size; cv.height = size;
+  cv.getContext('2d').drawImage(r.domElement, 0, 0);
+  const fl = await landmarker();
+  return { size, half, root, hp, skins, cam, cv, res: fl.detect(cv) };
+}
+
+/** MediaPipe's own reading of our head (the same render as the calibration): its depth per landmark (z, on the x
+ *  scale: the render is 2 * half metres wide), the blendshapes of our neutral face, its pose. The shape fit compares
+ *  his photo with this, so the landmarker's own leanings (its depth prior, a resting brow it reads as lowered) cancel. */
+window.reference = async function (opts = {}) {
+  const { size, half, res } = await front(opts);
+  if (!res.faceLandmarks || !res.faceLandmarks.length) return null;
+  const blend = {};
+  ((res.faceBlendshapes && res.faceBlendshapes[0] && res.faceBlendshapes[0].categories) || []).forEach((k) => { blend[k.categoryName] = +k.score.toFixed(4); });
+  const M = res.facialTransformationMatrixes && res.facialTransformationMatrixes[0];
+  return {
+    size, half, points: res.faceLandmarks[0].flatMap((p) => [+p.x.toFixed(5), +p.y.toFixed(5)]), z: res.faceLandmarks[0].map((p) => +p.z.toFixed(5)),
+    blend, matrix: M ? Array.from(M.data).map((x) => +x.toFixed(5)) : null,
+  };
+};
+
+window.calibrate = async function (opts = {}) {
+  const { size, half, hp, skins, cam, cv, res } = await front(opts);
+  if (!res.faceLandmarks || !res.faceLandmarks.length) return { ok: false, render: cv.toDataURL('image/png') };
+  const L = res.faceLandmarks[0];
+  const rc = new THREE.Raycaster(), out = [], tri = new THREE.Triangle(), bc = new THREE.Vector3();
+  const va = new THREE.Vector3(), vb = new THREE.Vector3(), vc = new THREE.Vector3();
+  let miss = 0;
+  for (let i = 0; i < L.length; i++) {
+    rc.setFromCamera(new THREE.Vector2(L[i].x * 2 - 1, -(L[i].y * 2 - 1)), cam);
+    const hits = rc.intersectObjects(skins, false);
+    if (!hits.length) { miss++; out.push(null); continue; }
+    const h = hits[0], m = h.object, f = h.face;
+    m.getVertexPosition(f.a, va); m.getVertexPosition(f.b, vb); m.getVertexPosition(f.c, vc);
+    va.applyMatrix4(m.matrixWorld); vb.applyMatrix4(m.matrixWorld); vc.applyMatrix4(m.matrixWorld);
+    tri.set(va, vb, vc); tri.getBarycoord(h.point, bc);
+    out.push({ prim: skins.indexOf(m), t: h.faceIndex, b: [bc.x, bc.y, bc.z], uv: [h.uv.x, h.uv.y], p: [h.point.x, h.point.y, h.point.z] });
+  }
+  // A landmark whose ray went into the eye or the mouth lands on the socket or mouth-interior pieces (other
+  // primitives or other UV islands): it takes the nearest front-facing vertex of the head's own UV island, in screen
+  // space. The island is everything joined to the nose tip through shared vertices (glTF splits vertices at seams).
+  const sk = skins[0], gp = sk.geometry.attributes.position, gn = sk.geometry.attributes.normal, guv = sk.geometry.attributes.uv;
+  const ix = sk.geometry.index.array, par = new Int32Array(gp.count).map((_, k) => k);
+  const find = (k) => { while (par[k] !== k) { par[k] = par[par[k]]; k = par[k]; } return k; };
+  for (let t = 0; t < ix.length; t += 3) { const a = find(ix[t]), b = find(ix[t + 1]), c = find(ix[t + 2]); par[b] = a; par[find(c)] = a; }
+  if (!out[4] || out[4].prim !== 0) return { ok: false, render: cv.toDataURL('image/png'), why: 'nose tip off the skin' };
+  const isl = find(ix[out[4].t * 3]);
+  const onIsland = (o) => o && o.prim === 0 && (o.t < 0 ? find(o.v) === isl : find(ix[o.t * 3]) === isl);
+  const scr = [], wv = new THREE.Vector3(), nm = new THREE.Matrix3().getNormalMatrix(sk.matrixWorld), nv = new THREE.Vector3();
+  for (let v = 0; v < gp.count; v++) {
+    sk.getVertexPosition(v, wv); wv.applyMatrix4(sk.matrixWorld);
+    nv.fromBufferAttribute(gn, v).applyMatrix3(nm).normalize();
+    if (find(v) !== isl || wv.y < hp.y - 0.2 || wv.z < hp.z || nv.z < 0.15) continue;
+    const q = wv.clone().project(cam);
+    scr.push([v, (q.x + 1) / 2, (1 - q.y) / 2, wv.x, wv.y, wv.z]);
+  }
+  let moved = 0;
+  for (let i = 0; i < L.length; i++) {
+    if (onIsland(out[i])) continue;
+    let best = null, bd = 1e9;
+    for (const s of scr) { const d = Math.hypot(s[1] - L[i].x, s[2] - L[i].y); if (d < bd) { bd = d; best = s; } }
+    out[i] = { prim: 0, t: -1, v: best[0], b: [1, 0, 0], uv: [guv.getX(best[0]), guv.getY(best[0])], p: [best[3], best[4], best[5]], snapped: +(bd * half * 2 * 1000).toFixed(2) };
+    moved++;
+  }
+
+  // overlays: the render with the landmarks, and the skin texture with the triangulation in UV space
+  const ov = document.createElement('canvas'); ov.width = size; ov.height = size;
+  const g = ov.getContext('2d'); g.drawImage(cv, 0, 0); g.fillStyle = '#00ff66';
+  for (const p of L) g.fillRect(p.x * size - 1.5, p.y * size - 1.5, 3, 3);
+  const { T, bad, edges } = triangles();
+  const map = skins[0].material.map, img = map.image, W = img.width, H = img.height;
+  const uvc = document.createElement('canvas'); uvc.width = W; uvc.height = H;
+  const u = uvc.getContext('2d'); u.drawImage(img, 0, 0);
+  u.strokeStyle = 'rgba(0,255,120,0.8)'; u.lineWidth = 1;
+  for (let i = 0; i < T.length; i += 3) {
+    const P = [T[i], T[i + 1], T[i + 2]].map((k) => out[k]);
+    if (P.some((p) => !p)) continue;
+    u.beginPath(); u.moveTo(P[0].uv[0] * W, P[0].uv[1] * H); u.lineTo(P[1].uv[0] * W, P[1].uv[1] * H); u.lineTo(P[2].uv[0] * W, P[2].uv[1] * H); u.closePath(); u.stroke();
+  }
+  u.fillStyle = '#ff3355';
+  out.forEach((p) => { if (p) u.fillRect(p.uv[0] * W - 2, p.uv[1] * H - 2, 4, 4); });
+  // the face region of the UV overlay only
+  let x0 = 1, x1 = 0, y0 = 1, y1 = 0;
+  out.forEach((p) => { if (p) { x0 = Math.min(x0, p.uv[0]); x1 = Math.max(x1, p.uv[0]); y0 = Math.min(y0, p.uv[1]); y1 = Math.max(y1, p.uv[1]); } });
+  const pad = 0.03, cx0 = Math.max(0, (x0 - pad) * W), cy0 = Math.max(0, (y0 - pad) * H), cw = Math.min(W, (x1 + pad) * W) - cx0, ch = Math.min(H, (y1 + pad) * H) - cy0;
+  const crop = document.createElement('canvas'); crop.width = Math.round(cw); crop.height = Math.round(ch);
+  crop.getContext('2d').drawImage(uvc, cx0, cy0, cw, ch, 0, 0, cw, ch);
+  return {
+    ok: true, miss, moved, n: L.length, bad, edges, tex: [W, H], head: [hp.x, hp.y, hp.z],
+    prims: skins.map((s) => ({ name: s.name, verts: s.geometry.attributes.position.count, tris: s.geometry.index.count / 3 })),
+    lm: out, tri: T, uvBox: [x0, y0, x1, y1],
+    render: ov.toDataURL('image/png'), uvFull: uvc.toDataURL('image/jpeg', 0.85), uvCrop: crop.toDataURL('image/png'),
+  };
+};
+
+/** landmarks of test pictures (the public-domain validation cut-outs only, and renders of our own head): x, y as
+ *  fractions of the picture, z (depth, on the x scale), the expression blendshapes and the head's pose matrix, the
+ *  same outputs the app's photo engine gives (studio/photo photo_core.js H.face) */
+window.detect = async function (url) {
+  const fl = await landmarker();
+  const img = new Image(); img.src = url; await img.decode();
+  const c = document.createElement('canvas'); c.width = img.naturalWidth; c.height = img.naturalHeight;
+  const g = c.getContext('2d'); g.fillStyle = '#808080'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0);
+  const res = fl.detect(c);
+  if (!res.faceLandmarks || !res.faceLandmarks.length) return null;
+  const blend = {};
+  ((res.faceBlendshapes && res.faceBlendshapes[0] && res.faceBlendshapes[0].categories) || []).forEach((k) => { blend[k.categoryName] = +k.score.toFixed(4); });
+  const M = res.facialTransformationMatrixes && res.facialTransformationMatrixes[0];
+  return {
+    w: c.width, h: c.height, points: res.faceLandmarks[0].flatMap((p) => [+p.x.toFixed(5), +p.y.toFixed(5)]),
+    z: res.faceLandmarks[0].map((p) => +p.z.toFixed(5)), blend, matrix: M ? Array.from(M.data).map((x) => +x.toFixed(5)) : null,
+  };
+};
+window.__ready = true;
+</script>
+</body></html>
